@@ -4,7 +4,7 @@
   "name": "Command Line SDK",
   "description": "The search, text and archive tools a development environment is expected to have.",
   "version": "1.0.0",
-  "image": "ghcr.io/containerpak/sdk-cli@sha256:caba83ee58a620281da3842405dc5ee9dbeeeea24c66fba107aa3f49c3c074f5",
+  "image": "ghcr.io/containerpak/sdk-cli@sha256:aca4f5d71aeddd3e1c5c0f0931564afa4e3f76f573787c43cbc3a771f23916d0",
   "binaries": [
     "/usr/bin/jq",
     "/usr/bin/rg",
